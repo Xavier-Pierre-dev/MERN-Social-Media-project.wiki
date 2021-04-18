@@ -155,6 +155,32 @@ In opposite we have also an other method call only by the senders of the client 
 
   };
 ``` 
+___
+## Flow Chart : 
+<div>
 
+[![](https://mermaid.ink/img/eyJjb2RlIjoiZ3JhcGggVERcbiAgICBBKENsaWVudCBBIDogRW50ZXIgaW5zaWRlIHRoZSByb29tKS0tPkIoMSA6IHNldERhdGEpXG4gICAgQi0tPkMoMiA6IGRpcGF0Y2ggYWRkUm9vbSBkYXRhKVxuICAgIEMtLT5EKDMgOiBzZXRNZXNzYWdlICYgc2V0Um9vbUlkKVxuICAgIEcoZSBpbnB1dCBjb250YWluIHRleHQgd3JpdGUgYnkgdGhlIHVzZXIgQ2xpZW50IEEpLS0-fG9uQ2xpY2t8RihzZW5kTWVzc2FnZSlcbiAgICBGLS0-fHNlbmRNZXNzYWdlIHRoaXJkIDogZGlzcGF0Y2ggYWRkTWVzc2FnZXxEXG4gICAgRC0tPlQoVXBkYXRlIHZpZXcpXG4gICAgRi0tPnxzZW5kTWVzc2FnZV9zb2NrZXR8SChzZW5kTWVzc2FnZV9Tb2NrZXQpXG4gICAgRi0tPnxzZW5kTWVzc2FnZSBmaXJzdCA6IGh0dHAgcmVxdWVzdHxKKHNlbmRNZXNzYWdlX1NvY2tldClcbiAgICBKLS0-fHNlbmRNZXNzYWdlIHNlY29uZCA6IGh0dHAgcmVzcG9uc2V8RlxuICAgIEgtLT58cGluZyBtZXNzYWdlfEooU2VydmVyKVxuICAgIEotLT58cG9uZyBtZXNzYWdlIG5vdGlmaWNhdGlvbnxLKENsaWVudCBCIDogcmVjZWl2ZU1lc3NhZ2VfU29ja2V0KVxuICAgIEotLT58cG9uZyBtZXNzYWdlIG5vdGlmaWNhdGlvbnxMKENsaWVudCBDIDogcmVjZWl2ZU1lc3NhZ2VfU29ja2V0KVxuICAgIEstLT58c2V0cmFuZEFjdHVhbCBvbmx5IG9uZSB0aW1lfE0oZGlzcGF0Y2ggZ2V0Um9vbSlcbiAgICBNLS0-fGh0dHAgcmVxdWVzdC9odHRwIHJlc3BvbnNlIHdpdGggc2VydmVyIHRoZW58TyhzZXRNZXNzYWdlICYgc2V0Um9vbUlkKVxuICAgIE8tLT5SKHVwZGF0ZSB2aWV3KVxuICAgIEwtLT58c2V0cmFuZEFjdHVhbCBvbmx5IG9uZSB0aW1lfFAoZGlzcGF0Y2ggZ2V0Um9vbSlcbiAgICBQLS0-fGh0dHAgcmVxdWVzdC9odHRwIHJlc3BvbnNlIHdpdGggc2VydmVyIHRoZW58UShzZXRNZXNzYWdlICYgc2V0Um9vbUlkKVxuICAgIFEtLT5TKFVwZGF0ZSB2aWV3KVxuIiwibWVybWFpZCI6e30sInVwZGF0ZUVkaXRvciI6ZmFsc2V9)](https://mermaid-js.github.io/mermaid-live-editor/#/edit/eyJjb2RlIjoiZ3JhcGggVERcbiAgICBBKENsaWVudCBBIDogRW50ZXIgaW5zaWRlIHRoZSByb29tKS0tPkIoMSA6IHNldERhdGEpXG4gICAgQi0tPkMoMiA6IGRpcGF0Y2ggYWRkUm9vbSBkYXRhKVxuICAgIEMtLT5EKDMgOiBzZXRNZXNzYWdlICYgc2V0Um9vbUlkKVxuICAgIEcoZSBpbnB1dCBjb250YWluIHRleHQgd3JpdGUgYnkgdGhlIHVzZXIgQ2xpZW50IEEpLS0-fG9uQ2xpY2t8RihzZW5kTWVzc2FnZSlcbiAgICBGLS0-fHNlbmRNZXNzYWdlIHRoaXJkIDogZGlzcGF0Y2ggYWRkTWVzc2FnZXxEXG4gICAgRC0tPlQoVXBkYXRlIHZpZXcpXG4gICAgRi0tPnxzZW5kTWVzc2FnZV9zb2NrZXR8SChzZW5kTWVzc2FnZV9Tb2NrZXQpXG4gICAgRi0tPnxzZW5kTWVzc2FnZSBmaXJzdCA6IGh0dHAgcmVxdWVzdHxKKHNlbmRNZXNzYWdlX1NvY2tldClcbiAgICBKLS0-fHNlbmRNZXNzYWdlIHNlY29uZCA6IGh0dHAgcmVzcG9uc2V8RlxuICAgIEgtLT58cGluZyBtZXNzYWdlfEooU2VydmVyKVxuICAgIEotLT58cG9uZyBtZXNzYWdlIG5vdGlmaWNhdGlvbnxLKENsaWVudCBCIDogcmVjZWl2ZU1lc3NhZ2VfU29ja2V0KVxuICAgIEotLT58cG9uZyBtZXNzYWdlIG5vdGlmaWNhdGlvbnxMKENsaWVudCBDIDogcmVjZWl2ZU1lc3NhZ2VfU29ja2V0KVxuICAgIEstLT58c2V0cmFuZEFjdHVhbCBvbmx5IG9uZSB0aW1lfE0oZGlzcGF0Y2ggZ2V0Um9vbSlcbiAgICBNLS0-fGh0dHAgcmVxdWVzdC9odHRwIHJlc3BvbnNlIHdpdGggc2VydmVyIHRoZW58TyhzZXRNZXNzYWdlICYgc2V0Um9vbUlkKVxuICAgIE8tLT5SKHVwZGF0ZSB2aWV3KVxuICAgIEwtLT58c2V0cmFuZEFjdHVhbCBvbmx5IG9uZSB0aW1lfFAoZGlzcGF0Y2ggZ2V0Um9vbSlcbiAgICBQLS0-fGh0dHAgcmVxdWVzdC9odHRwIHJlc3BvbnNlIHdpdGggc2VydmVyIHRoZW58UShzZXRNZXNzYWdlICYgc2V0Um9vbUlkKVxuICAgIFEtLT5TKFVwZGF0ZSB2aWV3KVxuIiwibWVybWFpZCI6e30sInVwZGF0ZUVkaXRvciI6ZmFsc2V9)
+</div>
 
-
+```mermaid
+graph TD
+    A(Client A : Enter inside the room)-->B(1 : setData)
+    B-->C(2 : dipatch addRoom data)
+    C-->D(3 : setMessage & setRoomId)
+    G(e input contain text write by the user Client A)-->|onClick|F(sendMessage)
+    F-->|sendMessage third : dispatch addMessage|D
+    D-->T(Update view)
+    F-->|sendMessage_socket|H(sendMessage_Socket)
+    F-->|sendMessage first : http request|J(sendMessage_Socket)
+    J-->|sendMessage second : http response|F
+    H-->|ping message|J(Server)
+    J-->|pong message notification|K(Client B : receiveMessage_Socket)
+    J-->|pong message notification|L(Client C : receiveMessage_Socket)
+    K-->|setrandActual only one time|M(dispatch getRoom)
+    M-->|http request/http response with server then|O(setMessage & setRoomId)
+    O-->R(update view)
+    L-->|setrandActual only one time|P(dispatch getRoom)
+    P-->|http request/http response with server then|Q(setMessage & setRoomId)
+    Q-->S(Update view)
+    
+```
