@@ -116,7 +116,7 @@ When we receive a message inside __send_message__ room who contain __data__, the
 __receive_message : ${data.room}__ . 
 
 ## Client part : 
-inside : https://github.com/Xavier-Pierre-dev/MERN-Social-Media-project/blob/main/client/src/components/Private_Chat/Chat.js
+inside __chat.js__ : https://github.com/Xavier-Pierre-dev/MERN-Social-Media-project/blob/main/client/src/components/Private_Chat/Chat.js
 
 we have a method : 
 ```js
