@@ -129,9 +129,19 @@ and then we can simply use this method inside our project with :
         .then(() => dispatch(getPosts()))
 ```
 
+<div align="center">
+
+![](https://github.com/Xavier-Pierre-dev/MERN-Social-Media-project/blob/main/doc/schema_4.png?raw=true)
+
+Screen-cap from "Modern React with Redux"
+</div>
+
+
 The advantage of this structure is that you can call these methods in any part of the code as long as you import them. 
 The code is also very hierarchical and the client/server logic is reflected. 
 Because the steps of writing the code can be described in a sequential way, this structure could allow us to generate a part of the code allowing us to save time and gain in productivity.
+
+
 
 ___
 
