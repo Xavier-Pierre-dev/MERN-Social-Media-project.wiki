@@ -20,6 +20,41 @@ router.patch('/comment-post/:id', postController.commentPost);
 router.patch('/edit-comment-post/:id', postController.editCommentPost);
 router.patch('/delete-comment-post/:id', postController.deleteCommentPost);
 ```
+___
+### Explaination
+The REST API inside this project are define by the combinaison of files contains inside : 
+* models
+* controllers
+* routes 
+* server.js
+
+The files __server.js__ will use method inside __routes__. And __routes__ will define the different methods to call for each type of http request we accept. So to be simple when a request match the template define by __server.js__ + __routes__ then a method define inside __controllers__ are called.
+__Example :__ 
+For the http request : __patch__ send to `http://localhost:5000/api/post/comment-post/:id` with `http://localhost:5000/` server address we have : 
+
+server.js : 
+```js
+const postRoutes = require('./routes/post.routes');
+app.use('/api/post', postRoutes);
+```
+
+routes > post.routes.js : 
+```js
+const postController = require('./../controllers/post.controller');
+router.patch('/comment-post/:id', postController.commentPost);
+```
+
+controllers > post.controllers.js : 
+```js
+module.exports.commentPost = (req, res) => {
+// method
+}
+```
+
+So when the server receive a http request patch `http://localhost:5000/api/post/comment-post/:id` then the method : __commentPost__ inside __post.controllers.js__ are call and it's this method whose will send back an answer. The folder __models__ define each model use inside the project for this example it's __post.model.js__ whose describe the __schema__ describe for __post__ inside our __MongoDB__ database. 
+![](https://github.com/Xavier-Pierre-dev/MERN-Social-Media-project/blob/main/doc/mermaid-diagram-2.png?raw=true)
+
+____
 ____
 ## User : 
 server.js :
