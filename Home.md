@@ -3,6 +3,12 @@
 ___
 ## Folder structure 
 
+
+<div align="center">
+
+![](https://mermaid.ink/svg/eyJjb2RlIjoiZ3JhcGggTFJcbiAgICBBKGNsaWVudCkgLS0-fGh0dHAgcmVxdWVzdHwgQihzZXJ2ZXIpXG4gICAgQiAtLT58aHR0cCByZXNwb25zZXwgQSIsIm1lcm1haWQiOnsidGhlbWUiOiJkZWZhdWx0In0sInVwZGF0ZUVkaXRvciI6ZmFsc2V9)
+</div>
+
 <table style="width:100%" align="center" width="100%" >
   <tr>
     <th>Front-End : Client</th>
@@ -50,52 +56,18 @@ ___
 </tr>
 </table>
 
-![](https://mermaid.ink/svg/eyJjb2RlIjoiZ3JhcGggTFJcbiAgICBBKGNsaWVudCkgLS0-fGh0dHAgcmVxdWVzdHwgQihzZXJ2ZXIpXG4gICAgQiAtLT58aHR0cCByZXNwb25zZXwgQSIsIm1lcm1haWQiOnsidGhlbWUiOiJkZWZhdWx0In0sInVwZGF0ZUVkaXRvciI6ZmFsc2V9)
-
+<script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+<script>
+mermaid.initialize({startOnLoad:true});
+</script>
 <div class="mermaid">
-
-graph LR
-    A(client) -->|http request| B(server)
-    B -->|http response| A
+     graph LR
+      A --- B
+      B-->C[fa:fa-ban forbidden]
+      B-->D(fa:fa-spinner);
 </div>
-
-
-<script src="https://cdn.rawgit.com/knsv/mermaid/0.5.1/dist/mermaid.min.js"></script>
-<script>mermaid.initialize({startOnLoad:true});</script>
-
-<div class="mermaid">
-
-graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
-
-</div>
-___
-
-<!doctype html>  
-<html lang="en">  
-   <head>  
-      <title>Mermaind Javascript Flow chart Example</title>  
-      <script src="https://cdnjs.cloudflare.com/ajax/libs/mermaid/8.0.0-rc.8/mermaid.min.js"></script>  
-      <script>mermaid.initialize({startOnLoad:true});</script>  
-   </head>  
-   <body>  
-      <div class="mermaid">  
-         graph TD  
-         A[Start] --> C{Answer Question?}  
-         C -->|Yes| D[Do Something]  
-         C -->|No| E[Do Something]  
-      </div>  
-   </body>  
-</html>  
-___
-
-
-
 ### Server : 
-#### REST API : How it's work? 
+#### REST API : How it's work ? 
 
 The REST API are define by the combinaison of files contains inside : 
 * models
