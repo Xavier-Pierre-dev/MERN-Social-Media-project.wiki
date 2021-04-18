@@ -134,3 +134,13 @@ The code is also very hierarchical and the client/server logic is reflected.
 Because the steps of writing the code can be described in a sequential way, this structure could allow us to generate a part of the code allowing us to save time and gain in productivity.
 
 
+Note : __middleware__ are called directly inside __server.js__ and will be executed before the process we describe here : 
+example :  
+server.js
+```js
+app.get('*', checkUser);
+app.get('/jwtid', requireAuth, (req, res) => {
+    res.status(200).send(res.locals.user._id)
+});
+```
+That's an exemple where every GET http request send to the server will call first the middleware then after continuous normaly like describe before if the user have a valid authentification cookie.
