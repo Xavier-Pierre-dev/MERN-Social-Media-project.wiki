@@ -56,20 +56,9 @@ ___
 </tr>
 </table>
 
-<script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
-<script>
-mermaid.initialize({startOnLoad:true});
-</script>
-<div class="mermaid">
-     graph LR
-      A --- B
-      B-->C[fa:fa-ban forbidden]
-      B-->D(fa:fa-spinner);
-</div>
-### Server : 
-#### REST API : How it's work ? 
-
-The REST API are define by the combinaison of files contains inside : 
+### REST API : Implementation on this project  
+#### Server : 
+The REST API inside this project are define by the combinaison of files contains inside : 
 * models
 * controllers
 * routes 
@@ -100,6 +89,47 @@ module.exports.commentPost = (req, res) => {
 ```
 
 So when the server receive a http request patch `http://localhost:5000/api/post/comment-post/:id` then the method : __commentPost__ inside __post.controllers.js__ are call and it's this method whose will send back an answer. The folder __models__ define each model use inside the project for this example it's __post.model.js__ whose describe the __schema__ describe for __post__ inside our __MongoDB__ database. 
+![](https://github.com/Xavier-Pierre-dev/MERN-Social-Media-project/blob/main/doc/mermaid-diagram-2.png?raw=true)
 
 
-## Test
+#### Client : 
+The Client are able to call the REST API inside this project with a __action/reducer__ define by the combinaison of files contains inside : 
+* actions
+* reducers
+
+![](https://github.com/Xavier-Pierre-dev/MERN-Social-Media-project/blob/main/doc/schema_3.png?raw=true)
+
+if we take the same example than the server for comment a post : 
+
+post.actions.js : 
+```js
+import axios
+// comments
+export const ADD_COMMENT = "ADD_COMMENT";
+  export const addComment = (postId, commenterId, text, commenterPseudo) => {
+    return (dispatch) => {
+      return axios({
+        method: "patch",
+        url: `${process.env.REACT_APP_API_URL}api/post/comment-post/${postId}`,
+        data: { commenterId, text, commenterPseudo },
+      })
+        .then((res) => {
+          dispatch({ type: ADD_COMMENT, payload: { postId } });
+        })
+        .catch((err) => console.log(err));
+    };
+  };
+```
+
+then the file __post.reducer.js__ allow us to store locally the data whose are send back by the http request 
+
+and then we can simply use this method inside our project with : 
+```js
+      dispatch(addComment(post._id, userData._id, text, userData.pseudo))
+        .then(() => dispatch(getPosts()))
+```
+
+The advantage of this structure is that you can call these methods in any part of the code as long as you import them. 
+The code is also very hierarchical and the client/server logic is reflected. 
+Because the steps of writing the code can be described in a sequential way, this structure could allow us to generate a part of the code allowing us to save time and gain in productivity.
+
