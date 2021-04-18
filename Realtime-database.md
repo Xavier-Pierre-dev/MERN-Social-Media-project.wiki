@@ -17,7 +17,7 @@ graph LR
     D(client C)
 ```
 
-In this project i use socket.io for handle this concern. When I'm sending a request to the server using http request, i send also a message to the server with socket.io this message can be considered like a ping message but the pong answer are send to every other client like the schemas : 
+In this project i use socket.io for handle this concern. When I'm sending a request to the server using http request, i send also a message to the server with socket.io this message can be considered like a __ping message__ but the __pong answer__ are send to every other client like the schemas : 
 
 <div align="center">
 
