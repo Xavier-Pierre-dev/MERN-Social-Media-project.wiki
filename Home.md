@@ -1,15 +1,3 @@
-You can render UML diagrams using [Mermaid](https://mermaidjs.github.io/). For example, this will produce a sequence diagram:
-
-```mermaid
-graph LR
-A[Square Rect] -- Link text --> B((Circle))
-A --> C(Round Rect)
-B --> D{Rhombus}
-C --> D
-```
-
-
-
 # 🚀 MERN PROJECT : Social media project 🚀
 ![](https://github.com/Xavier-Pierre-dev/MERN-Social-Media-project/blob/main/social-media.JPG?raw=true)
 ___
@@ -62,27 +50,48 @@ ___
 </tr>
 </table>
 
-<img>https://mermaid.ink/svg/eyJjb2RlIjoiZ3JhcGggTFJcbiAgICBBKGNsaWVudCkgLS0-fGh0dHAgcmVxdWVzdHwgQihzZXJnZ3ZlcilcbiAgICBCIC0tPnxodHRwIHJlc3BvbnNlfCBBIiwibWVybWFpZCI6eyJ0aGVtZSI6ImRlZmF1bHQifSwidXBkYXRlRWRpdG9yIjpmYWxzZX0</img>
 ![](https://mermaid.ink/svg/eyJjb2RlIjoiZ3JhcGggTFJcbiAgICBBKGNsaWVudCkgLS0-fGh0dHAgcmVxdWVzdHwgQihzZXJ2ZXIpXG4gICAgQiAtLT58aHR0cCByZXNwb25zZXwgQSIsIm1lcm1haWQiOnsidGhlbWUiOiJkZWZhdWx0In0sInVwZGF0ZUVkaXRvciI6ZmFsc2V9)
 
 <div class="mermaid">
+
 graph LR
     A(client) -->|http request| B(server)
     B -->|http response| A
 </div>
 
-```mermaid!
-graph LR
-    A(client) -->|http request| B(server)
-    B -->|http response| A
-```
 
-@startmermaid
-pie title Pets adopted by volunteers
-  "Dogs" : 386
-  "Cats" : 85
-  "Rats" : 35
-@endmermaid
+<script src="https://cdn.rawgit.com/knsv/mermaid/0.5.1/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({startOnLoad:true});</script>
+
+<div class="mermaid">
+
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+
+</div>
+___
+
+<!doctype html>  
+<html lang="en">  
+   <head>  
+      <title>Mermaind Javascript Flow chart Example</title>  
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/mermaid/8.0.0-rc.8/mermaid.min.js"></script>  
+      <script>mermaid.initialize({startOnLoad:true});</script>  
+   </head>  
+   <body>  
+      <div class="mermaid">  
+         graph TD  
+         A[Start] --> C{Answer Question?}  
+         C -->|Yes| D[Do Something]  
+         C -->|No| E[Do Something]  
+      </div>  
+   </body>  
+</html>  
+___
+
 
 
 ### Server : 
