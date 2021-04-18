@@ -1,9 +1,14 @@
-<script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js">
-</script>
-<script>
-mermaid.initialize({startOnLoad:true});
-</script>
-___
+You can render UML diagrams using [Mermaid](https://mermaidjs.github.io/). For example, this will produce a sequence diagram:
+
+```mermaid
+graph LR
+A[Square Rect] -- Link text --> B((Circle))
+A --> C(Round Rect)
+B --> D{Rhombus}
+C --> D
+```
+
+
 
 # 🚀 MERN PROJECT : Social media project 🚀
 ![](https://github.com/Xavier-Pierre-dev/MERN-Social-Media-project/blob/main/social-media.JPG?raw=true)
